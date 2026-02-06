@@ -1,0 +1,11 @@
+matplotlib~=3.5.2
+numpy~=1.23.1
+tqdm~=4.67.1
+daqp~=0.7.2
+cvxpy~=1.2.1
+osqp~=0.6.2.post5
+numba~=0.60.0
+gymnasium~=1.1.1
+control~=0.9.4
+imageio~=2.33.1
+scipy~=1.8.1
